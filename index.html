@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>How to Use Android Studio for Beginners: Your First App, Step by Step</title>
+</head>
+<body>
+<h1>How to Use Android Studio for Beginners: Your First App, Step by Step</h1>
+<h2>1. What you will build</h2>
+<p>If you have never used an Android development tool, Android Studio can look complicated. Start with a small, complete project instead of trying to learn every menu first.</p>
+<p>This beginner walkthrough uses Kotlin and Jetpack Compose, Google's modern toolkit for building Android interfaces. You will install Android Studio, create a project, run it on the Android Emulator and change the text it displays.</p>
+<p>The goal is a working first project, not a finished commercial app. The template supplies a starting screen, so you can focus on the basic workflow: install, create, run and edit.</p>
+<h2>2. What you need before you start</h2>
+<p>Android Studio is Google's official integrated development environment (IDE) for Android apps. It contains the editor, build tools and Android Emulator in one package.</p>
+<p>As of 3 December 2026, the latest stable release is Android Studio Rabbit 2, version 2026.2.2 Patch 3. Use the stable channel for a first project and check the <a href="https://developer.android.com/studio/releases">official release page</a> again when downloading, because patches can change.</p>
+<p>Google's minimum requirements vary by operating system. Windows requires 64-bit Windows 10; macOS requires macOS 12 and an Apple M1 chip or a sixth-generation Intel Core processor or newer; Linux requires a 64-bit distribution with glibc 2.31 or later. Windows and Linux ARM processors are not supported.</p>
+<p>For all three desktop systems, the minimum is 8 GB RAM and 8 GB free disk space for Android Studio alone. To run the emulator as well, Google recommends 16 GB RAM and 16 GB free disk space. The emulator also needs hardware virtualization support on Windows and Linux. See <a href="https://developer.android.com/studio/install">Android Studio system requirements</a> and <a href="https://developer.android.com/studio/run/emulator">Android Emulator requirements</a>.</p>
+<h2>3. Install Android Studio</h2>
+<ol>
+<li>Open the official <a href="https://developer.android.com/studio">Android Studio download page</a> and select the download for your operating system. The page identifies the current stable release.</li>
+<li>Read and accept the Android SDK licence terms, then download the installer. Avoid third-party download sites.</li>
+<li>On Windows: the recommended download is the EXE installer. Open it and follow the installation prompts. If you use the ZIP archive instead, extract it to a suitable location, open the android-studio/bin folder and launch studio64.exe on a 64-bit system.</li>
+<li>On macOS: open the downloaded DMG, drag Android Studio into Applications, and launch it.</li>
+<li>On Linux: extract the downloaded TAR.GZ archive to an appropriate application folder. Install any required 64-bit libraries. Open the android-studio/bin folder in a terminal and run studio.sh.</li>
+<li>When Android Studio starts, choose whether to import existing settings if asked, then complete the Setup Wizard. The first setup can take time because Android Studio needs to download development components. Keep the computer connected and let the downloads finish.</li>
+</ol>
+<h2>4. Create your first project</h2>
+<p>For a new beginner project, use the current Compose-based Empty Activity template. Android's project documentation recommends Empty Activity as the starting point for new Compose projects.</p>
+<ol>
+<li>Launch Android Studio. On the Welcome screen, select New Project.</li>
+<li>In the New Project window, choose the Phone and Tablet category.</li>
+<li>Select Empty Activity, then click Next. This template creates a simple single-screen Compose app.</li>
+<li>Configure the project:
+<ul>
+<li>Name: enter FirstAndroidApp or another clear practice name.</li>
+<li>Package name: keep the generated value for a learning project. Android Studio uses it as the project namespace and unique app identifier.</li>
+<li>Save location: keep the suggested folder or choose a location you can find again.</li>
+<li>Language: choose Kotlin. Kotlin is Google's recommended language for new Android projects and is required for Jetpack Compose.</li>
+<li>Minimum API level: choose the lowest Android version you intend to support. A lower minimum can make the app install on more devices, but may limit newer features.</li>
+</ul>
+</li>
+<li>Click Finish and wait while Android Studio creates the files and synchronizes the project with Gradle. The progress appears in the status bar at the bottom of the window.</li>
+</ol>
+<p>When the project opens, the Project panel shows its files. The editor is where you read and change code. The official <a href="https://developer.android.com/studio/projects/create-project">Create a project guide</a> explains the wizard fields. Google's <a href="https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app">first Android app codelab</a> demonstrates the Empty Activity workflow.</p>
+<h2>5. Run it on the Android Emulator</h2>
+<p>An Android Virtual Device (AVD) describes the virtual device's hardware and Android system image.</p>
+<ol>
+<li>Open View &gt; Tool Windows &gt; Device Manager.</li>
+<li>Click +, then Create Virtual Device.</li>
+<li>In Select Hardware, choose a phone profile and click Next.</li>
+<li>In System Image, choose an Android API level. Download the image if Android Studio offers that option, then continue.</li>
+<li>Review Verify Configuration and click Finish. The new virtual device should appear in Device Manager and in the toolbar's target-device menu. Choose the new AVD there before running the app.</li>
+<li>Select the new AVD in the toolbar's target-device menu and click Run (the green triangle).</li>
+</ol>
+<p>The first emulator launch may take a minute or so; later launches can be faster because a saved snapshot can restore the previous state. Android Studio installs the app on the selected virtual device and starts it. The screen should show Hello Android! Use your computer's mouse and keyboard to interact with the virtual phone.</p>
+<p>If your computer cannot run the emulator comfortably, you can test on a physical Android device instead — see Google's <a href="https://developer.android.com/studio/run/device">hardware-device instructions</a>. For details, see <a href="https://developer.android.com/studio/run/managing-avds">Create and manage virtual devices</a> and <a href="https://developer.android.com/studio/run/emulator">Run apps on the Android Emulator</a>.</p>
+<h2>6. What the starter code does</h2>
+<p>Open MainActivity.kt in the app's source files. In a Compose starter project, the activity is the Android entry point for the app.</p>
+<p>The onCreate() function runs when Android creates the activity. Inside it, setContent { ... } tells Jetpack Compose what user interface to display.</p>
+<p>The generated theme wrapper applies the app's design defaults, such as its Material theme. A function marked @Composable describes part of the interface. The starter Greeting() composable receives a name and uses Text() to display a short message such as "Hello Android!". Change the text or the name argument, then click Run again to see the updated greeting.</p>
+<p>You do not need to understand every import, modifier or generated file on day one. Start by finding MainActivity.kt, the setContent block and the composable that creates the visible text. Those are enough to understand the first screen. Google's <a href="https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app">first-app codelab</a> walks through these pieces.</p>
+<h2>7. Common first-run problems</h2>
+<ul>
+<li>Gradle sync is still running: let setup and dependency downloads finish. If sync fails, read the Build or sync output and use the suggested action.</li>
+<li>The emulator will not start: check free disk space. It requires at least 5 GB free at startup. Close unused apps if memory is limited. Check that virtualization is enabled if your system supports it.</li>
+<li>The emulator is slow: check the system requirements and hardware acceleration. If performance remains poor, test on a physical device.</li>
+<li>The app will not run on the AVD: make sure the virtual device's API level is at least the project's minimum API level.</li>
+</ul>
+<p>If the system image download is unavailable, open Tools &gt; SDK Manager and check that the Android platform and emulator components for your selected image are installed. Google's <a href="https://developer.android.com/studio/intro/update">SDK Manager guide</a> explains how to add missing packages. Profiles that include Google Play are available only for some system images. See the <a href="https://developer.android.com/studio/run/emulator-troubleshooting">emulator troubleshooting guide</a> for documented issues. Error messages vary, so do not apply an unrelated fix based on a similar-looking message.</p>
+<h2>8. The bottom line</h2>
+<p>Install stable Android Studio, create a Kotlin Empty Activity project, finish Gradle sync, create an AVD, run the app on the emulator and change the greeting text. That is your first working Android app — and a practical starting point for learning more.</p>
+</body>
+</html>
