@@ -2,98 +2,87 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>How to Use Android Studio for Beginners: Your First App, Step by Step</title>
+<title>How to Install Android Studio and Run Your First App</title>
 </head>
 <body>
-<h1>How to Use Android Studio for Beginners: Your First App, Step by Step</h1>
-<h2>1. What you will build</h2>
-<p>If you have never used an Android development tool, Android Studio can look complicated. Start with a small, complete project instead of trying to learn every menu first.</p>
-<p>This beginner walkthrough uses Kotlin and Jetpack Compose, Google's modern toolkit for building Android interfaces. You will install Android Studio, create a project, run it on the Android Emulator and change the text it displays.</p>
-<p>The goal is a working first project, not a finished commercial app. The template supplies a starting screen, so you can focus on the basic workflow: install, create, run and edit.</p>
-<h2>2. What you need before you start</h2>
-<p>Android Studio is Google's official integrated development environment (IDE) for Android apps. It contains the editor, build tools and Android Emulator in one package.</p>
-<p>As of 3 December 2026, the latest stable release is Android Studio Rabbit 2, version 2026.2.2 Patch 3. Use the stable channel for a first project and check the official release page again when downloading, because patches can change.</p>
-<p>Google's minimum requirements vary by operating system. Windows requires 64-bit Windows 10; macOS requires macOS 12 and an Apple M1 chip or a sixth-generation Intel Core processor or newer; Linux requires a 64-bit distribution with glibc 2.31 or later. Windows and Linux ARM processors are not supported.</p>
-<p>For all three desktop systems, the minimum is 8 GB RAM and 8 GB free disk space for Android Studio alone. To run the emulator as well, Google recommends 16 GB RAM and 16 GB free disk space. The emulator also needs hardware virtualization support on Windows and Linux. See <a href="https://developer.android.com/studio/install">Android Studio system requirements</a> and Android Emulator requirements.</p>
-<h2>3. Install Android Studio</h2>
+<figure>
+<img src="images/how-to-install-android-studio-and-run-your-first-app.webp" alt="How to install android studio and run your first app — laptop screen">
+<figcaption>Android App Help</figcaption>
+</figure>
+<p>Photo: cottonbro studio</p>
+<h1>How to Install Android Studio and Run Your First App</h1>
+<p>Android Studio is the official IDE for Android development. It bundles the Android SDK, an emulator, and the tools you need to build and test apps. This guide takes you from download to a running app.</p>
+<h2>1. Check the system requirements</h2>
+<p>Before you download anything, check that your computer meets the <a href="https://developer.android.com/studio">Android Studio system requirements</a>. You need a 64-bit operating system, at least 8 GB of RAM (16 GB is more comfortable), and 8 GB of free disk space for the IDE, SDK and emulator images.</p>
+<h2>2. Download and install Android Studio</h2>
+<p>Download Android Studio from the <a href="https://developer.android.com/studio">official Android Studio download page</a>. Run the installer and accept the default options unless you have a reason to change them. On Windows, the installer asks whether to install the Android Virtual Device; keep it selected so you can run the emulator later.</p>
+<p>When setup finishes, open Android Studio. The first launch runs a setup wizard that downloads the Android SDK components and the latest platform tools. Let it finish before you continue.</p>
+<h2>3. Create your first project</h2>
+<p>On the welcome screen, click New Project, then choose the Empty Activity template.</p>
 <ol>
-<li>Open the official Android Studio download page and select the download for your operating system. The page identifies the current stable release.</li>
-<li>Read and accept the Android SDK licence terms, then download the installer. Avoid third-party download sites.</li>
-<li>On Windows: the recommended download is the EXE installer. Open it and follow the installation prompts. If you use the ZIP archive instead, extract it to a suitable location, open the android-studio/bin folder and launch studio64.exe on a 64-bit system.</li>
-<li>On macOS: open the downloaded DMG, drag Android Studio into Applications, and launch it.</li>
-<li>On Linux: extract the downloaded TAR.GZ archive to an appropriate application folder. Install any required 64-bit libraries. Open the android-studio/bin folder in a terminal and run studio.sh.</li>
-<li>When Android Studio starts, choose whether to import existing settings if asked, then complete the Setup Wizard. The first setup can take time because Android Studio needs to download development components. Keep the computer connected and let the downloads finish.</li>
-</ol>
-<h2>4. Create your first project</h2>
-<p>For a new beginner project, use the current Compose-based Empty Activity template. Android's project documentation recommends Empty Activity as the starting point for new Compose projects.</p>
-<ol>
-<li>Launch Android Studio. On the Welcome screen, select New Project.</li>
-<li>In the New Project window, choose the Phone and Tablet category.</li>
-<li>Select Empty Activity, then click Next. This template creates a simple single-screen Compose app.</li>
-<li>Configure the project:
-<ul>
-<li>Name: enter FirstAndroidApp or another clear practice name.</li>
-<li>Package name: keep the generated value for a learning project. Android Studio uses it as the project namespace and unique app identifier.</li>
+<li>Project name: choose a short name for your app.</li>
+<li>Package name: keep the generated value for a learning project. Android Studio uses it as the project namespace.</li>
 <li>Save location: keep the suggested folder or choose a location you can find again.</li>
-<li>Language: choose Kotlin. Kotlin is Google's recommended language for new Android projects and is required for Jetpack Compose.</li>
-<li>Minimum API level: choose the lowest Android version you intend to support. A lower minimum can make the app install on more devices, but may limit newer features.</li>
-</ul>
-</li>
-<li>Click Finish and wait while Android Studio creates the files and synchronizes the project with Gradle. The progress appears in the status bar at the bottom of the window.</li>
+<li>Language: choose Kotlin. Kotlin is Google's recommended language for new Android projects and is supported by the Android documentation.</li>
+<li>Minimum API level: choose the lowest Android version you intend to support. A lower minimum can limit the features you can use.</li>
 </ol>
-<p>When the project opens, the Project panel shows its files. The editor is where you read and change code. The official Create a project guide explains the wizard fields. Google's <a href="https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app">first Android app codelab</a> demonstrates the Empty Activity workflow.</p>
+<p>For a first project, choose the default options. The template gives you a working app that displays "Hello Android!" Use your computer's mouse to click buttons in the IDE and type in the editor.</p>
+<h2>4. Wait for Gradle sync to finish</h2>
+<p>Android Studio builds projects with Gradle. After you create the project, the IDE downloads dependencies and synchronizes the project. A progress bar appears at the bottom of the window.</p>
+<p>Do not run the app until sync completes. If sync fails, read the error in the Build window and check your network connection.</p>
 <h2>5. Run it on the Android Emulator</h2>
-<p>An Android Virtual Device (AVD) describes the virtual device's hardware and Android system image.</p>
+<p>An Android Virtual Device (AVD) describes the virtual device's hardware and Android system image. You create one in Device Manager and choose its system image when you set it up.</p>
 <ol>
-<li>Open View &gt; Tool Windows &gt; Device Manager.</li>
+<li>Open View&gt;Tool Windows&gt;Device Manager.</li>
 <li>Click +, then Create Virtual Device.</li>
 <li>In Select Hardware, choose a phone profile and click Next.</li>
-<li>In System Image, choose an Android API level. Download the image if Android Studio offers that option, then continue.</li>
-<li>Review Verify Configuration and click Finish. The new virtual device should appear in Device Manager and in the toolbar's target-device menu. Choose the new AVD there before running the app.</li>
+<li>In System Image, choose an Android API level. Download the image if Android Studio offers that option.</li>
+<li>Review Verify Configuration and click Finish. The new virtual device should appear in Device Manager.</li>
 <li>Select the new AVD in the toolbar's target-device menu and click Run (the green triangle).</li>
 </ol>
-<p>The first emulator launch may take a minute or so; later launches can be faster because a saved snapshot can restore the previous state. Android Studio installs the app on the selected virtual device and starts it. The screen should show Hello Android! Use your computer's mouse and keyboard to interact with the virtual phone.</p>
-<p>If your computer cannot run the emulator comfortably, you can test on a physical Android device instead — see Google's hardware-device instructions. For details, see Create and manage virtual devices and Run apps on the Android Emulator.</p>
+<p>The first emulator launch may take a minute or so; later launches can be faster because a saved state is reused.</p>
+<p>If your computer cannot run the emulator comfortably, you can test on a physical Android device instead — see Google's hardware-device instructions.</p>
 <h2>6. What the starter code does</h2>
-<p>Open MainActivity.kt in the app's source files. In a Compose starter project, the activity is the Android entry point for the app.</p>
-<p>The onCreate() function runs when Android creates the activity. Inside it, setContent { ... } tells Jetpack Compose what user interface to display.</p>
-<p>The generated theme wrapper applies the app's design defaults, such as its Material theme. A function marked @Composable describes part of the interface. The starter Greeting() composable receives a name and uses Text() to display a short message such as "Hello Android!". Change the text or the name argument, then click Run again to see the updated greeting.</p>
-<p>You do not need to understand every import, modifier or generated file on day one. Start by finding MainActivity.kt, the setContent block and the composable that creates the visible text. Those are enough to understand the first screen. Google's first-app codelab walks through these pieces.</p>
+<p>Open MainActivity.kt in the app's source files. In a Compose starter project, the activity is the entry point and it sets the screen content.</p>
+<p>The onCreate() function runs when Android creates the activity. Inside it, setContent { ... } tells Android which composable function draws the screen.</p>
+<p>The generated theme wrapper applies the app's design defaults, such as its Material theme. A function named Greeting draws the "Hello Android!" text.</p>
+<p>You do not need to understand every import, modifier or generated file on day one. Start by finding MainActivity.kt, the setContent block and the composable that creates the visible text. Those are enough to make your first change.</p>
 <h2>7. Common first-run problems</h2>
 <ul>
 <li>Gradle sync is still running: let setup and dependency downloads finish. If sync fails, read the Build or sync output and use the suggested action.</li>
 <li>The emulator will not start: check free disk space. It requires at least 5 GB free at startup. Close unused apps if memory is limited. Check that virtualization is enabled if your system supports it.</li>
-<li>The emulator is slow: check the system requirements and hardware acceleration. If performance remains poor, test on a physical device.</li>
+<li>The emulator is slow: check the system requirements and hardware acceleration. If performance remains poor, test on a physical Android device.</li>
 <li>The app will not run on the AVD: make sure the virtual device's API level is at least the project's minimum API level.</li>
 </ul>
-<p>If the system image download is unavailable, open Tools &gt; SDK Manager and check that the Android platform and emulator components for your selected image are installed. Google's SDK Manager guide explains how to add missing packages. Profiles that include Google Play are available only for some system images. See the emulator troubleshooting guide for documented issues. Error messages vary, so do not apply an unrelated fix based on a similar-looking message.</p>
+<p>If the system image download is unavailable, open Tools&gt;SDK Manager and check that the Android platform and emulator components for your selected image are installed. Google's SDK Manager guide explains how to check and update the installed packages.</p>
 <h2>8. The bottom line</h2>
-<p>Install stable Android Studio, create a Kotlin Empty Activity project, finish Gradle sync, create an AVD, run the app on the emulator and change the greeting text. That is your first working Android app — and a practical starting point for learning more.</p>
+<p>Install stable Android Studio, create a Kotlin Empty Activity project, finish Gradle sync, create an AVD, run the app on the emulator and change the greeting text. That is your first working Android app.</p>
 <p>See also: <a href="android-tv-box-keeps-restarting.html">Android TV Box Keeps Restarting? How to Fix It in 2026</a></p>
- <p>See also: <a href="unitv-old-version-apk.html">UniTV Old Version APK: How to Choose, Download and Install</a></p>
- <p>See also: <a href="youcine-old-version-apk.html">YouCine Old Version APK: How to Choose, Download and Install</a></p>
- <p>See also: <a href="moviebox-old-version-apk.html">MovieBox Old Version APK — How to Choose, Download and Install</a></p>
+ <p>See also: <a href="unitv-old-version-apk.html">UniTV Old Version APK: How to Choose, Download and Install Safely</a></p>
+ <p>See also: <a href="youcine-old-version-apk.html">YouCine Old Version APK: How to Choose, Download and Install Safely</a></p>
+ <p>See also: <a href="moviebox-old-version-apk.html">MovieBox Old Version APK — How to Choose, Download and Install Safely</a></p>
  <p>See also: <a href="install-apk-on-android-tv-without-play-store.html">How to Install APK on Android TV Without Play Store: A Practical Guide</a></p>
  <p>See also: <a href="why-is-my-apk-not-installing-on-android-tv.html">Why Is My APK Not Installing on Android TV? Causes and Fixes</a></p>
  <p>See also: <a href="app-not-installed-error-android-fix.html">App Not Installed Error Android Fix: Causes and Troubleshooting Steps</a></p>
  <p>See also: <a href="how-to-fix-parse-error-when-installing-apk-android.html">How to Fix Parse Error When Installing APK Android</a></p>
  <p>See also: <a href="best-note-taking-app-for-android-tablet.html">Best Note Taking App for Android Tablet: How to Choose</a></p>
- <p>See also: <a href="is-it-safe-to-install-apk-from-unknown-sources.html">Is It Safe to Install APK from Unknown Sources? What to Know?</a></p>
+ <p>See also: <a href="is-it-safe-to-install-apk-from-unknown-sources.html">Is It Safe to Install APK from Unknown Sources? What to Know</a></p>
  <p>See also: <a href="how-to-clear-cache-on-android-tv.html">How to Clear Cache on Android TV: A Practical Guide for Individual Apps</a></p>
  <p>See also: <a href="how-to-update-android-system-webview-manually.html">How to Update Android System WebView Manually: A Guide for Phones and Tablets</a></p>
  <p>See also: <a href="why-is-downloader-missing-from-install-unknown-apps-on-firestick.html">Why Is Downloader Missing from Install Unknown Apps on Firestick?</a></p>
  <p>See also: <a href="can-you-install-android-apks-on-fire-tv-devices-running-vega-os.html">Can You Install Android APKs on Fire TV Devices Running Vega OS?</a></p>
  <p>See also: <a href="why-does-a-streaming-app-buffer-on-firestick-when-youtube-works-fine.html">Why Does a Streaming App Buffer on Firestick When YouTube Works Fine?</a></p>
- <p>See also: <a href="how-to-transfer-apk-from-android-phone-to-android-tv-wirelessly.html">How to Transfer APK From Android Phone to Android TV Wirelessly?</a></p>
+ <p>See also: <a href="how-to-transfer-apk-from-android-phone-to-android-tv-wirelessly.html">How to Transfer APK From Android Phone to Android TV Wirelessly</a></p>
  <p>See also: <a href="how-to-check-if-an-apk-is-arm64-or-armeabi-v7a-before-installing.html">How to Check If an APK Is Arm64 or Armeabi-v7a Before Installing?</a></p>
  <p>See also: <a href="why-does-android-say-app-not-installed-as-package-appears-to-be-invalid.html">Why Does Android Say App Not Installed as Package Appears to Be Invalid?</a></p>
  <p>See also: <a href="why-is-android-system-webview-disabled-and-cannot-be-enabled.html">Why Is Android System WebView Disabled and Cannot Be Enabled?</a></p>
- <p>See also: <a href="how-to-fix-android-system-webview-update-stuck-on-pending.html">How to Fix Android System WebView Update Stuck on Pending?</a></p>
+ <p>See also: <a href="how-to-fix-android-system-webview-update-stuck-on-pending.html">How to Fix Android System WebView Update Stuck on Pending</a></p>
  <p>See also: <a href="why-does-my-streaming-app-show-a-black-screen-with-sound-on-android-tv.html">Why Does My Streaming App Show a Black Screen With Sound on Android TV?</a></p>
- <p>See also: <a href="how-to-downgrade-an-android-app-without-losing-data.html">How to Downgrade an Android App Without Losing Data?</a></p>
+ <p>See also: <a href="how-to-downgrade-an-android-app-without-losing-data.html">How to Downgrade an Android App Without Losing Data</a></p>
  <p>See also: <a href="why-does-an-old-version-apk-stop-working-after-an-android-update.html">Why Does an Old Version APK Stop Working After an Android Update?</a></p>
- <p>See also: <a href="how-to-install-xapk-files-on-android-without-a-computer.html">How to Install XAPK Files on Android Without a Computer?</a></p>
+ <p>See also: <a href="how-to-install-xapk-files-on-android-without-a-computer.html">How to Install XAPK Files on Android Without a Computer</a></p>
  <p>See also: <a href="google-play-services-vs-google-play-store-what-is-the-difference.html">Google Play Services vs Google Play Store What Is the Difference?</a></p>
  <p>See also: <a href="how-to-fix-subtitles-out-of-sync-in-android-movie-apps.html">How to Fix Subtitles Out of Sync in Android Movie Apps</a></p>
+ <p>See also: <a href="how-to-stop-google-play-from-auto-updating-a-sideloaded-app.html">How to Stop Google Play From Auto Updating a Sideloaded App</a></p>
 </body>
 </html>
