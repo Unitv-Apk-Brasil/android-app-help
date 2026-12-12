@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Update a Sideloaded App Without Losing Data? (2026)</title>
+<meta name="description" content="How do I update a sideloaded app on Android TV without losing its data? Install the new APK over the old app, never uninstall first, and match the signing key.">
+<meta property="og:image" content="https://unitv-apk-brasil.github.io/android-app-help/images/how-do-i-update-a-sideloaded-app-on-android-tv-without-losing-its-data.webp">
+</head>
+<body>
+<figure>
+<img style="max-width:640px;width:100%;height:auto;display:block;margin:0 auto" src="images/how-do-i-update-a-sideloaded-app-on-android-tv-without-losing-its-data.webp" alt="Update a Sideloaded App Without Losing Data? (2026)">
+<figcaption>Android App Help</figcaption>
+</figure>
+<h1>Update a Sideloaded App Without Losing Data? (2026)</h1>
+<p class="meta">Published 12 December 2026 · By Android App Help</p>
+<h2>Introduction</h2>
+<p>Yes — you can update a sideloaded app on Android TV without losing its data, by installing the newer APK over the existing app and never uninstalling the old one first. The question how do i update a sideloaded app on android tv without losing its data comes down to one rule: the new APK must carry the same package name and signing key, and come from the same source. The checks below walk through that rule step by step.</p>
+<p>This article was drafted with AI assistance and verified against the sources listed in the search results section below.</p>
+<p>Updating a sideloaded app differs from updating one from the Play Store, which will not auto-update a sideloaded app.</p>
+<h2>What updating a sideloaded app means — how do i update a sideloaded app on android tv without losing its data</h2>
+<p>A sideloaded app keeps its data — logins, settings, watch history — inside the app, not in the APK file. A newer APK installed over the old app replaces its code and leaves that data in place. That install-over update is the only route that keeps the data safe.</p>
+<p>Two things must match for it to work. The new APK must carry the same package name as the installed app, and it must be signed with the same signing key. If either one differs, the TV treats the new file as a different app, or it forces an uninstall first — and the data goes with the old app.</p>
+<p>The same source matters too: Google's AI Overview says the new APK should come from the same source as the original, because the signing key ties the two files together. A newer APK from a different source may carry a different key.</p>
+<p>Guides about updating sideloaded apps describe the same manual job. The phrase update sideloaded app android tv covers that hand-done update.</p>
+<p>The risk is the order of the steps, not the update itself.</p>
+<h2>The seven checks, part 1</h2>
+<p>The seven checks, in order:</p>
+<table>
+<tr><th>Check</th><th>What to check</th></tr>
+<tr><td>Confirm the update is a newer version of the same app</td><td>The new APK must carry the same package name as the installed app; a different package name installs a second app, not an update.</td></tr>
+<tr><td>Do not uninstall the old app first</td><td>Install the new APK over the existing app; uninstalling first deletes the app's data with it.</td></tr>
+<tr><td>Check the signing key matches</td><td>The new APK must be signed with the same signing key and come from the same source; a different signing key forces an uninstall and the data is lost.</td></tr>
+<tr><td>Get the newer APK onto the TV</td><td>Use a file manager, the Downloader app, or Send Files to TV — the route already used to sideload the app.</td></tr>
+<tr><td>Install the newer APK over the existing app</td><td>Open the APK file and install it without removing the old app; the TV updates the app in place and keeps its data.</td></tr>
+<tr><td>Use ADB "adb install -r" if the file-manager route fails</td><td>The -r flag reinstalls while keeping the app's data.</td></tr>
+<tr><td>Free up TV storage first, and do not wait for the Play Store</td><td>Check the TV has room for the update; do not wait for a Play Store update that will never come. Reinstalling from scratch is the last resort, knowing the data goes with it.</td></tr>
+</table>
+<h3>Check 1 — Confirm the update is a newer version of the same app</h3>
+<p>The new APK must carry the same package name as the installed app. A different package name installs a second app beside the old one, not an update. Google's AI Overview states this rule, not as a verified fix. The capture gives no way to read the package name on the TV.</p>
+<h3>Check 2 — Do not uninstall the old app first</h3>
+<p>Install the new APK over the existing app. Uninstalling first deletes the app's data before the new version arrives. The rule behind how do i update a sideloaded app on android tv without losing its data is simple: install over, never uninstall first. A sideloaded app update without uninstall is the only route that keeps the data. Google's AI Overview states this as its core answer.</p>
+<h3>Check 3 — Check the signing key matches</h3>
+<p>The new APK must be signed with the same signing key and come from the same source as the installed app. A different signing key forces an uninstall, and the data is lost with it. Google's AI Overview states this warning. The capture gives no way to read the signing key on the TV, so confirm it with the source of the APK.</p>
+<h3>Check 4 — Get the newer APK onto the TV</h3>
+<p>Use a file manager, the Downloader app, or Send Files to TV — the route already used to sideload the app. These are the routes for how do i update a sideloaded app on android tv without losing its data by hand. Google's AI Overview names these three routes.</p>
+<h2>The seven checks, part 2</h2>
+<h3>Check 5 — Install the newer APK over the existing app</h3>
+<p>To update apk without losing data, open the new APK and let it install over the old app without removing it. The TV updates the app in place and keeps its data. To install apk over existing app files, accept the install prompt and wait for it to finish. This is the step where how do i update a sideloaded app on android tv without losing its data is answered in practice. Google's AI Overview gives this as its core answer.</p>
+<h3>Check 6 — Use ADB "adb install -r" if the file-manager route fails</h3>
+<p>If the file manager cannot install the new APK, Google's AI Overview names ADB "adb install -r" as the alternative route. The -r flag reinstalls while keeping the app's data. The capture does not verify this command on a TV, so treat it as Google's route. No ADB setup is given here.</p>
+<h3>Check 7 — Free up TV storage first, and do not wait for the Play Store</h3>
+<p>Free up TV storage first; a full TV can block the install, Google's AI Overview warns. The Play Store will not auto-update a sideloaded app, so do not wait for one. Some results describe sideloaded android apps auto-update tools, but the Play Store will not update one. Reinstalling from scratch is the last resort, knowing the data goes with it.</p>
+<h2>What this problem is not</h2>
+<p>how do i update a sideloaded app on android tv without losing its data is an install-over problem, not a Play Store fault.</p>
+<p>Piece #44 is an app that keeps asking to update after updating, not a manual sideload update.</p>
+<p>Piece #51 is an unresponsive Play Store <a href="why-does-the-update-button-in-google-play-store-do-nothing-for-one-app.html">Update button</a>, not a manual APK update.</p>
+<p>Piece #35 is a <a href="how-to-downgrade-an-android-app-without-losing-data.html">downgrade</a> to an older version, not an update to a newer one.</p>
+<p>Piece #57 is a sideloaded app stuck in the app drawer, not an update.</p>
+<p>Piece #58 is a sideloaded app that crashes on launch, not an update.</p>
+<p>Piece #46 is <a href="why-does-an-android-tv-app-sign-me-out-every-tv-restart.html">sign-out</a> after every TV restart, not an update.</p>
+<h2>What the search results show</h2>
+<p>12 December 2026 USA/New York capture: 16 organic results (eight named, eight broad); no own pages. Positions 7–10 had no organic result. The query how do i update a sideloaded app on android tv without losing its data showed a full AI Overview.</p>
+<p>Google's full AI Overview said yes — install the newer APK over the existing app and do not uninstall first, with data preserved when the package name and signing key match and the APK comes from the same source. It named a file manager, Downloader, Send Files to TV, or ADB "adb install -r", and warned of a different signing key, no Play Store auto-update, and full storage. Six sources: Android Enthusiasts Stack Exchange, YouTube Ask About Tech & Tips (twice), Sony UK, Stack Overflow and Reddit; none were ours.</p>
+<p>Positions:</p>
+<ol>
+<li>reddit.com — Updating sideloaded apps : r/AndroidTV</li>
+<li>xapktoapk.com — How to Update Android Apps Without Google Play Store</li>
+<li>community.sony.co.uk — Updating of sideloaded apps</li>
+<li>android.stackexchange.com — Will updating an app with a sideloaded apk delete app data?</li>
+<li>stackoverflow.com — Android, sideloading applications and keep them up to ...</li>
+<li>xdaforums.com — Updating sideloaded app</li>
+<li>howtogeek.com — Sideloaded Android apps can now auto-update like Play ...</li>
+<li>facebook.com — How to Update Sideloaded Android Apps</li>
+<li>askwoody.com — Remove and Reinstall a Sideloaded APK from Android TV</li>
+<li>superboxtvnow.com — How to Update an Android TV Box: Firmware and App Updates</li>
+<li>apkprotechs.com — Update APK Without Losing Data on Android - Apkprotech.com</li>
+<li>rocplayer.com — How to Sideload Apps on Android TV for More Streaming ...</li>
+<li>tech.yahoo.com — Sideloaded Android apps can now auto-update like Play ...</li>
+<li>rosekimothotraining.threestones.tv — How To Sideload Apps On Android TV Safely by Candida</li>
+<li>xda-developers.com — How to sideload apps on Android TV: APK Install and ADB ...</li>
+<li>youtube.com — How Do You Safely Update Sideloaded Streaming Apps on ...</li>
+</ol>
+<p>Position 12 lists Facebook's source name and title only; it was neither opened nor used. Position 18's link text gives the fuller "…by Candida Rose Kimotho School of Etiquette".</p>
+<p>Eight of the 16 results directly answer the update-without-data-loss question; the rest cover sideloading in general, firmware or box updates, or auto-update tools. Searches for update sideloaded apps android tv return the same install-over advice, and the results that explain how to update sideloaded android apps agree on it.</p>
+<p>The top 16 results, by position:</p>
+<table>
+<tr><th>Position</th><th>Source</th><th>Title</th></tr>
+<tr><td>1</td><td>reddit.com</td><td>Updating sideloaded apps : r/AndroidTV</td></tr>
+<tr><td>2</td><td>xapktoapk.com</td><td>How to Update Android Apps Without Google Play Store</td></tr>
+<tr><td>3</td><td>community.sony.co.uk</td><td>Updating of sideloaded apps</td></tr>
+<tr><td>4</td><td>android.stackexchange.com</td><td>Will updating an app with a sideloaded apk delete app data?</td></tr>
+<tr><td>5</td><td>stackoverflow.com</td><td>Android, sideloading applications and keep them up to ...</td></tr>
+<tr><td>6</td><td>xdaforums.com</td><td>Updating sideloaded app</td></tr>
+<tr><td>11</td><td>howtogeek.com</td><td>Sideloaded Android apps can now auto-update like Play ...</td></tr>
+<tr><td>12</td><td>facebook.com</td><td>How to Update Sideloaded Android Apps</td></tr>
+<tr><td>13</td><td>askwoody.com</td><td>Remove and Reinstall a Sideloaded APK from Android TV</td></tr>
+<tr><td>14</td><td>superboxtvnow.com</td><td>How to Update an Android TV Box: Firmware and App Updates</td></tr>
+<tr><td>15</td><td>apkprotechs.com</td><td>Update APK Without Losing Data on Android - Apkprotech.com</td></tr>
+<tr><td>16</td><td>rocplayer.com</td><td>How to Sideload Apps on Android TV for More Streaming ...</td></tr>
+<tr><td>17</td><td>tech.yahoo.com</td><td>Sideloaded Android apps can now auto-update like Play ...</td></tr>
+<tr><td>18</td><td>rosekimothotraining.threestones.tv</td><td>How To Sideload Apps On Android TV Safely by Candida</td></tr>
+<tr><td>19</td><td>xda-developers.com</td><td>How to sideload apps on Android TV: APK Install and ADB ...</td></tr>
+<tr><td>20</td><td>youtube.com</td><td>How Do You Safely Update Sideloaded Streaming Apps on ...</td></tr>
+</table>
+<p>Positions 7–10 had no organic result and are not filled.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>how do i update a sideloaded app on android tv without losing its data?</h3>
+<p>Install the newer APK over the existing app and never uninstall the old one first. The new APK must carry the same package name and signing key.</p>
+<h3>Will the update delete my app data?</h3>
+<p>Not if the update installs over the old app. The question will updating an app with a sideloaded apk delete app data is answered by the install-over rule: no, not when the package name and key match. Data is lost only when the old app is uninstalled first, or a different key forces it.</p>
+<h3>Does the Play Store update sideloaded apps?</h3>
+<p>No — and that is why how do i update a sideloaded app on android tv without losing its data stays a manual job: no store update will arrive on its own.</p>
+<h2>Conclusion</h2>
+<p>how do i update a sideloaded app on android tv without losing its data? Install the newer APK over the old app, never uninstall first, and check that the package name, signing key and source all match. To update apk without losing data, free up storage and do not wait for the Play Store. If the signing key does not match, reinstalling from scratch is the last resort — knowing the data goes with it.</p>
+</body>
+</html>
